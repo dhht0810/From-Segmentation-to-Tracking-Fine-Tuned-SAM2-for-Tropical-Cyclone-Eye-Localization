@@ -1,0 +1,8 @@
+torch
+lightning
+numpy
+pandas
+opencv-python
+tqdm
+matplotlib
+wandb
